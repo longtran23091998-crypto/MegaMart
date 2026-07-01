@@ -1,0 +1,41 @@
+Prompt 1
+
+Giải thích giúp mình Business Rule của bài MegaMart này theo cách đơn giản nhất, kèm ví dụ từng trường hợp MEMBER và VIP.
+
+Prompt 2
+
+Trong đoạn legacy code này, những chỗ nào có khả năng sai logic? Hãy chỉ ra nhưng chưa cần sửa.
+
+Prompt 3
+
+Hãy phân tích các case biên (boundary cases) quan trọng nhất trong bài này và giải thích vì sao chúng dễ gây bug.
+
+Prompt 4
+
+Vì sao điều kiện orderTotal > 500000 là sai trong bài này? Nó gây lỗi gì trong thực tế?
+
+Prompt 5
+
+Nếu không dùng test, làm sao một developer có thể phát hiện lỗi này bằng tay?
+Prompt 6
+
+Hãy giúp mình thiết kế Test Matrix theo kỹ thuật Boundary Value Analysis cho bài này.
+
+Prompt 7
+
+Tạo danh sách test cases tối thiểu nhưng đủ coverage (normal + boundary + negative).
+
+Prompt 8
+
+Giải thích vì sao mỗi test case trong mốc 499,999 / 500,000 / 500,001 lại quan trọng.
+Prompt 9
+
+Hãy hướng dẫn mình viết Unit Test cho hàm calculateRewardPoints theo kiểu TDD (RED → GREEN → REFACTOR).
+
+Prompt 10
+
+Tạo helper function assertEquals trong JavaScript và giải thích cách nó hoạt động.
+
+Prompt 11
+
+Viết các test case nhưng KHÔNG sửa code gốc trước.
